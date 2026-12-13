@@ -1,8 +1,10 @@
 # Manish Tiwari
 
-**@manishtiwari2 · Software engineer**
+**@manishtiwari2 · Backend and full-stack engineer**
 
-I build backend systems and full-stack products, with a focus on payment workflows, offline-first operations, and evaluating retrieval systems. I'm studying computer science at Sitare University and graduate in 2027.
+I'm studying computer science at Sitare University and graduate in 2027. I'm looking for backend or full-stack internships and early-career roles.
+
+I build payment workflows, offline-first apps, and services with real tests. Start with [Alarsio](#alarsio) (offline-first construction app, in pilot), [NextHire](#nexthire) (sandboxed code judge), and [TaskFlow API](#taskflow-api) (Django REST, CI on every pull request).
 
 [Portfolio](https://manish-tiwari-2.vercel.app/) · [Resume](https://manish-tiwari-2.vercel.app/Manish-Tiwari-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/manish-tiwari2578/) · [Email](mailto:manishtiwari2578@gmail.com)
 
@@ -32,104 +34,94 @@ Three pull requests merged into [system-design-mastery](https://github.com/manni
 
 [Full project index](./PROJECTS.md) · [Public repositories](https://github.com/manishtiwari2?tab=repositories)
 
+### Alarsio
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Alarsio</h3>
-      <a href="./assets/projects/alarsio.png"><img src="./assets/projects/alarsio.png" alt="Screenshot of the Alarsio public site" width="100%"></a>
-      <p><strong>Construction operations</strong></p>
-      <p>Owned Sites and Attendance on a four-person team building an offline-first construction platform. Site supervisors capture attendance in the field, and owners review and correct records on the web.</p>
-      <p><sub>Next.js · Expo · Supabase · Turborepo</sub></p>
-      <p><a href="https://github.com/alarsio-labs/alarsio-web">Source</a> · <a href="https://www.alarsio.com/">Live site</a> · <a href="./PROJECTS.md#alarsio">Project details</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>UPI Gateway</h3>
-      <a href="./assets/projects/upi-gateway.png"><img src="./assets/projects/upi-gateway.png" alt="Architecture diagram of the UPI Gateway and its webhook delivery workers" width="100%"></a>
-      <p><strong>Payments · Private source</strong></p>
-      <p>Built a multi-merchant payments backend with provider-verified payment status, refunds, and signed webhook delivery. Payment events are recorded with the state change and delivered by a retrying worker.</p>
-      <p><sub>NestJS · Next.js · PostgreSQL · Redis · BullMQ</sub></p>
-      <p><a href="./PROJECTS.md#upi-gateway">Architecture notes</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>NextHire</h3>
-      <a href="./assets/projects/nexthire.png"><img src="./assets/projects/nexthire.png" alt="Screenshot of NextHire’s problem editor during a timed contest" width="100%"></a>
-      <p><strong>Online judge</strong></p>
-      <p>Built a coding practice platform that runs submissions against hidden tests in isolated Docker containers. Verdicts arrive live, and users can enter timed contests or revisit problems through spaced repetition.</p>
-      <p><sub>React · Node.js · PostgreSQL · Redis · Docker</sub></p>
-      <p><a href="https://github.com/manishtiwari2/nexthire">Source</a> · <a href="./PROJECTS.md#nexthire">Project details</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Agentic RAG over PDFs</h3>
-      <a href="./assets/projects/agentic-rag.png"><img src="./assets/projects/agentic-rag.png" alt="Architecture diagram of PDF ingestion, hybrid retrieval, reranking, and answer generation" width="100%"></a>
-      <p><strong>Retrieval and evaluation · Private source</strong></p>
-      <p>Built cited PDF question answering with OCR, hybrid retrieval, and reranking. Evaluated retrieval and agent-loop variants on 76 human-verified questions and kept the baseline when the agent loop reduced faithfulness.</p>
-      <p><sub>Python · FAISS · BM25 · Cross-encoder reranking</sub></p>
-      <p><a href="./PROJECTS.md#agentic-rag-over-pdfs">Evaluation notes</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>GATE Saathi</h3>
-      <a href="./assets/projects/gate-saathi.png"><img src="./assets/projects/gate-saathi.png" alt="Screenshot of the GATE Saathi homepage and study room preview" width="100%"></a>
-      <p><strong>Collaborative exam preparation</strong></p>
-      <p>Built a practice platform with previous-year questions, timed mocks, and collaborative study rooms with chat and presence. The AI doubt feature uses Claude.</p>
-      <p><sub>Next.js · TypeScript · PostgreSQL · Prisma</sub></p>
-      <p><a href="https://github.com/manishtiwari2/gate-saathi">Source</a> · <a href="./PROJECTS.md#gate-saathi">Project details</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>BLOOP Interpreter</h3>
-      <a href="./assets/projects/bloop.png"><img src="./assets/projects/bloop.png" alt="Screenshot of the BLOOP web playground with its editor and output panel" width="100%"></a>
-      <p><strong>Programming languages</strong></p>
-      <p>Built a small object-oriented language with a hand-written lexer, a recursive-descent parser, and a tree-walking evaluator. A companion web playground lets visitors run programs.</p>
-      <p><sub>Java · JavaScript</sub></p>
-      <p><a href="https://github.com/manishtiwari2/bloop-interpreter-java">Source</a> · <a href="https://bloop-web.onrender.com/">Playground</a> · <a href="./PROJECTS.md#bloop-interpreter">Project details</a></p>
-    </td>
-  </tr>
-</table>
+**Construction operations**
+
+<a href="./assets/projects/alarsio.png"><img src="./assets/projects/alarsio.png" alt="Screenshot of the Alarsio public site" width="100%"></a>
+
+Offline-first construction platform built by a four-person team. Site supervisors capture attendance in the field, and owners review and correct records on the web. The repo README lists Identity and Access, Sites, Workforce, Attendance, and Wage Summaries under my name. Some of these were handed to me when a teammate left.
+
+**Evidence:** row-level security on every table, SQL test suites, written architecture decisions in `docs/`, and CI for typecheck, lint, tests, and database tests. Pilot stage; the Android build is an internal pilot APK.
+
+<sub>Next.js · Expo · Supabase · Turborepo</sub>
+
+[Source](https://github.com/alarsio-labs/alarsio-web) · [Live site](https://www.alarsio.com/) · [Feature status](https://github.com/alarsio-labs/alarsio-web/blob/main/docs/FEATURES.md) · [Project details](./PROJECTS.md#alarsio)
+
+### NextHire
+
+**Online judge**
+
+<a href="./assets/projects/nexthire.png"><img src="./assets/projects/nexthire.png" alt="Screenshot of NextHire’s problem editor during a timed contest" width="100%"></a>
+
+Code runs against hidden tests in a throwaway Docker container with no network, a read-only filesystem, a non-root user, and memory and time limits. The API never runs user code. A BullMQ worker does, and verdicts reach the browser over Socket.IO, with polling as a fallback. Users can enter timed contests or revisit problems through spaced repetition.
+
+**Evidence:** 219 server tests, a seed step that refuses any problem whose reference solution fails its own tests, and an end-to-end smoke script. 12 judged problems. Local only: there is no hosted demo because the judge needs a Docker host.
+
+<sub>React · Node.js · PostgreSQL · Redis · Docker</sub>
+
+[Source](https://github.com/manishtiwari2/nexthire) · [Design notes](https://github.com/manishtiwari2/nexthire/tree/main/docs) · [Testing](https://github.com/manishtiwari2/nexthire/blob/main/docs/TESTING.md) · [Project details](./PROJECTS.md#nexthire)
+
+### TaskFlow API
+
+**Backend API**
+
+<a href="./assets/projects/taskflow.png"><img src="./assets/projects/taskflow.png" alt="Screenshot of TaskFlow API’s Swagger documentation showing auth and project routes" width="100%"></a>
+
+Django REST API for projects, members, and tasks, with JWT authentication. Non-members get 404. Members who are not the owner get 403 on changes. A task can only be assigned to a project member. A test caps the project list at 3 queries.
+
+**Evidence:** 46 tests and 99% coverage reported in the repo. GitHub Actions runs the tests, lint, and a migration check on PostgreSQL 16; the latest run on `main` passed. Runs locally in about two minutes. No hosted demo.
+
+<sub>Django REST Framework · PostgreSQL · OpenAPI</sub>
+
+[Source and setup](https://github.com/manishtiwari2/taskflow-api) · [Interview notes](https://github.com/manishtiwari2/taskflow-api/blob/main/docs/INTERVIEW_NOTES.md) · [Project details](./PROJECTS.md#taskflow-api)
+
+### UPI Gateway
+
+**Payments · Private source**
+
+<a href="./assets/projects/upi-gateway.png"><img src="./assets/projects/upi-gateway.png" alt="Architecture diagram of the UPI Gateway and its webhook delivery workers" width="100%"></a>
+
+Multi-merchant payments backend with provider-verified payment status, refunds, and signed webhook delivery. Payment events are written in the same database transaction as the state change and delivered by a retrying worker.
+
+**Evidence:** architecture diagram and design notes only. The source is private.
+
+<sub>NestJS · Next.js · PostgreSQL · Redis · BullMQ</sub>
+
+[Architecture notes](./PROJECTS.md#upi-gateway)
+
+### Agentic RAG over PDFs
+
+**Retrieval and evaluation · Private source**
+
+<a href="./assets/projects/agentic-rag.png"><img src="./assets/projects/agentic-rag.png" alt="Architecture diagram of PDF ingestion, hybrid retrieval, reranking, and answer generation" width="100%"></a>
+
+Cited PDF question answering with OCR, hybrid retrieval, and reranking. I compared a baseline with a bounded agent loop on 76 human-verified questions and kept the baseline when the agent loop reduced faithfulness.
+
+**Evidence:** pipeline diagram and evaluation notes only. The source is private.
+
+<sub>Python · FAISS · BM25 · Cross-encoder reranking</sub>
+
+[Evaluation notes](./PROJECTS.md#agentic-rag-over-pdfs)
+
+### GATE Saathi
+
+**Collaborative exam preparation**
+
+<a href="./assets/projects/gate-saathi.png"><img src="./assets/projects/gate-saathi.png" alt="Screenshot of the GATE Saathi homepage and study room preview" width="100%"></a>
+
+Practice platform with previous-year questions, timed mocks, and collaborative study rooms with chat and presence. The AI doubt feature uses Claude.
+
+<sub>Next.js · TypeScript · PostgreSQL · Prisma</sub>
+
+[Source](https://github.com/manishtiwari2/gate-saathi) · [Project details](./PROJECTS.md#gate-saathi)
 
 ## More projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Customer Churn Predictor</h3>
-      <a href="./assets/projects/churn.png"><img src="./assets/projects/churn.png" alt="Screenshot of the churn prediction form and its result panel" width="100%"></a>
-      <p><strong>Model serving</strong></p>
-      <p>Served a Random Forest model through FastAPI, with a reproducible training pipeline, Docker, tests, and a model card. The selected model reached 0.855 ROC-AUC on the held-out test set.</p>
-      <p><sub>Python · scikit-learn · FastAPI · Docker</sub></p>
-      <p><a href="https://github.com/manishtiwari2/customer-churn-predictor">Source</a> · <a href="./PROJECTS.md#customer-churn-predictor">Project details</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>URL Shortener</h3>
-      <a href="./assets/projects/url-shortener.png"><img src="./assets/projects/url-shortener.png" alt="Architecture diagram of the short-link redirect path and asynchronous analytics" width="100%"></a>
-      <p><strong>Backend systems · Private source</strong></p>
-      <p>Built a modular Spring Boot service for short links. Redirects use Redis with a PostgreSQL fallback, while click analytics run off the request path.</p>
-      <p><sub>Java · Spring Boot · React · PostgreSQL · Redis</sub></p>
-      <p><a href="./PROJECTS.md#url-shortener">Architecture notes</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Contest Judge</h3>
-      <a href="./assets/projects/contest-judge.png"><img src="./assets/projects/contest-judge.png" alt="Screenshot of the Contest Judge host dashboard" width="100%"></a>
-      <p><strong>Developer tools</strong></p>
-      <p>Built a lightweight Java and Python contest judge with an in-browser editor, hidden-test grading, and a live host dashboard. Participants can join a contest over a local network.</p>
-      <p><sub>Python · Java</sub></p>
-      <p><a href="https://github.com/manishtiwari2/contest-self">Source</a> · <a href="./PROJECTS.md#contest-judge">Project details</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>TaskFlow API</h3>
-      <a href="./assets/projects/taskflow.png"><img src="./assets/projects/taskflow.png" alt="Screenshot of TaskFlow API’s Swagger documentation showing auth and project routes" width="100%"></a>
-      <p><strong>Backend API</strong></p>
-      <p>Built a REST API for project membership and task assignments with owner and member permissions, JWT authentication, OpenAPI documentation, and automated checks in CI.</p>
-      <p><sub>Django REST Framework · PostgreSQL · OpenAPI</sub></p>
-      <p><a href="https://github.com/manishtiwari2/taskflow-api">Source</a> · <a href="./PROJECTS.md#taskflow-api">Project details</a></p>
-    </td>
-  </tr>
-</table>
+- **BLOOP Interpreter** — object-oriented language with a hand-written lexer, recursive-descent parser, and tree-walking evaluator, plus a web playground. [Source](https://github.com/manishtiwari2/bloop-interpreter-java) · [Playground](https://bloop-web.onrender.com/) · [Details](./PROJECTS.md#bloop-interpreter)
+- **Customer Churn Predictor** — Random Forest served through FastAPI, with Docker, tests, and a model card. 0.855 ROC-AUC on the held-out test set. [Source](https://github.com/manishtiwari2/customer-churn-predictor) · [Details](./PROJECTS.md#customer-churn-predictor)
+- **URL Shortener** (private source) — Spring Boot service with Redis redirects, a PostgreSQL fallback, and analytics off the request path. [Architecture notes](./PROJECTS.md#url-shortener)
+- **Contest Judge** — local Java and Python contest judge with hidden-test grading and a host dashboard. [Source](https://github.com/manishtiwari2/contest-self) · [Details](./PROJECTS.md#contest-judge)
 
 [More software projects, coursework, and practice repositories →](./PROJECTS.md#other-public-projects)
 
