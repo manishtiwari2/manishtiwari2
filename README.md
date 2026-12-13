@@ -1,74 +1,123 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:3b82f6&height=180&section=header&text=Manish%20Tiwari&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Backend%20%C2%B7%20Full-Stack%20%C2%B7%20Applied%20AI&descSize=18&descAlignY=60" alt="Manish Tiwari — Software Engineer" />
+# Manish Tiwari
 
-<p align="center">
-  <a href="https://manish-tiwari-2.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-manish--tiwari--2.vercel.app-3b82f6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://manish-tiwari-2.vercel.app/Manish-Tiwari-Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-0f172a?style=for-the-badge" alt="Resume" /></a>
-  <a href="https://www.linkedin.com/in/manish-tiwari2578/"><img src="https://img.shields.io/badge/LinkedIn-manish--tiwari2578-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:manishtiwari2578@gmail.com"><img src="https://img.shields.io/badge/Email-manishtiwari2578@gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+**@manishtiwari2 · Software engineer**
 
-## 👋 About
+I build backend systems and full-stack products, with a focus on payment workflows, offline-first operations, and evaluating retrieval systems. I'm studying computer science at Sitare University and graduate in 2027.
 
-Computer Science undergraduate at **Sitare University** (B.Tech, graduating July 2027, GPA 8.20, full scholarship) building **backend systems, full-stack apps and applied AI**. I have shipped production iOS work at **Beans.ai** and I am the top contributor on **Alarsio**, a four-person offline-first platform for construction contractors.
+[Portfolio](https://manish-tiwari-2.vercel.app/) · [Résumé](https://manish-tiwari-2.vercel.app/Manish-Tiwari-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/manish-kumar-tiwari-2578) · [Email](mailto:manishtiwari2578@gmail.com)
 
-Open to **software engineering internships and full-time roles**.
+## Experience
 
-## 💼 Experience
+**iOS Engineer Intern, Beans.ai · May–July 2026**
 
-**iOS Engineer Intern — Beans.ai** · May – July 2026
-Rebuilt 80% of the Beans Route iOS app using SwiftUI, MVVM and Clean Architecture; reduced third-party dependencies and automated code generation.
+Rebuilt about 80% of the Beans Route iOS app with SwiftUI, MVVM, and Clean Architecture. Reduced third-party dependencies and automated code generation.
 
-## 🚀 Featured Projects
+## Featured projects
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [**Alarsio**](https://github.com/alarsio-labs/alarsio-web) · [live](https://alarsio-web.vercel.app) | Offline-first construction operations platform. Top contributor (130+ commits, 26 merged PRs); owned Sites and Attendance. | Next.js, Expo, Supabase, Turborepo |
-| **UPI Gateway** *(private)* | Multi-merchant UPI payment gateway: provider-verified payments, refunds, signed webhooks. | NestJS, Next.js, PostgreSQL, Redis, BullMQ |
-| [**GATE Saathi**](https://github.com/manishtiwari2/gate-saathi) | GATE exam-prep platform: PYQs, timed mocks, AI doubt engine, study rooms. | Next.js, Prisma, Postgres, Claude API |
-| [**Agentic RAG over PDFs**](https://github.com/manishtiwari2/agentic-rag-pdf) | PDF Q&A pipeline with a benchmark harness for measuring trade-offs. | Python, FAISS, BM25, reranker |
-| [**NextHire**](https://github.com/manishtiwari2/nexthire) | Online judge: submissions run in isolated Docker containers against hidden tests. | React, Node.js, Prisma, Docker |
+[Full project index](./PROJECTS.md) · [Public repositories](https://github.com/manishtiwari2?tab=repositories)
 
-**More:** [BLOOP Interpreter](https://github.com/manishtiwari2/bloop-interpreter-java) (pure Java, no parser generators) · [Customer Churn Predictor](https://github.com/manishtiwari2/customer-churn-predictor) · [Contest Judge](https://github.com/manishtiwari2/contest-self) · URL Shortener *(private)*
 
-## 🛠️ Skills
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Alarsio</h3>
+      <a href="./assets/projects/alarsio.png"><img src="./assets/projects/alarsio.png" alt="Screenshot of the Alarsio public site" width="100%"></a>
+      <p><strong>Construction operations</strong></p>
+      <p>Owned Sites and Attendance on a four-person team building an offline-first construction platform. Site supervisors capture attendance in the field, and owners review and correct records on the web.</p>
+      <p><sub>Next.js · Expo · Supabase · Turborepo</sub></p>
+      <p><a href="https://github.com/alarsio-labs/alarsio-web">Source</a> · <a href="https://www.alarsio.com/">Live site</a> · <a href="./PROJECTS.md#alarsio">Project details</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>UPI Gateway</h3>
+      <a href="./assets/projects/upi-gateway.png"><img src="./assets/projects/upi-gateway.png" alt="Architecture diagram of the UPI Gateway and its webhook delivery workers" width="100%"></a>
+      <p><strong>Payments · Private source</strong></p>
+      <p>Built a multi-merchant payments backend with provider-verified payment status, refunds, and signed webhook delivery. Payment events are recorded with the state change and delivered by a retrying worker.</p>
+      <p><sub>NestJS · Next.js · PostgreSQL · Redis · BullMQ</sub></p>
+      <p><a href="./PROJECTS.md#upi-gateway">Architecture notes</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>NextHire</h3>
+      <a href="./assets/projects/nexthire.png"><img src="./assets/projects/nexthire.png" alt="Screenshot of NextHire’s problem editor during a timed contest" width="100%"></a>
+      <p><strong>Online judge</strong></p>
+      <p>Built a coding practice platform that runs submissions against hidden tests in isolated Docker containers. Verdicts arrive live, and users can enter timed contests or revisit problems through spaced repetition.</p>
+      <p><sub>React · Node.js · PostgreSQL · Redis · Docker</sub></p>
+      <p><a href="https://github.com/manishtiwari2/nexthire">Source</a> · <a href="./PROJECTS.md#nexthire">Project details</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Agentic RAG over PDFs</h3>
+      <a href="./assets/projects/agentic-rag.png"><img src="./assets/projects/agentic-rag.png" alt="Architecture diagram of PDF ingestion, hybrid retrieval, reranking, and answer generation" width="100%"></a>
+      <p><strong>Retrieval and evaluation · Private source</strong></p>
+      <p>Built cited PDF question answering with OCR, hybrid retrieval, and reranking. Evaluated retrieval and agent-loop variants on 76 human-verified questions and kept the baseline when the agent loop reduced faithfulness.</p>
+      <p><sub>Python · FAISS · BM25 · Cross-encoder reranking</sub></p>
+      <p><a href="./PROJECTS.md#agentic-rag-over-pdfs">Evaluation notes</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>GATE Saathi</h3>
+      <a href="./assets/projects/gate-saathi.png"><img src="./assets/projects/gate-saathi.png" alt="Screenshot of the GATE Saathi homepage and study room preview" width="100%"></a>
+      <p><strong>Collaborative exam preparation</strong></p>
+      <p>Built a practice platform with previous-year questions, timed mocks, and collaborative study rooms with chat and presence. The AI doubt feature uses Claude.</p>
+      <p><sub>Next.js · TypeScript · PostgreSQL · Prisma</sub></p>
+      <p><a href="https://github.com/manishtiwari2/gate-saathi">Source</a> · <a href="./PROJECTS.md#gate-saathi">Project details</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>BLOOP Interpreter</h3>
+      <a href="./assets/projects/bloop.png"><img src="./assets/projects/bloop.png" alt="Screenshot of the BLOOP web playground with its editor and output panel" width="100%"></a>
+      <p><strong>Programming languages</strong></p>
+      <p>Built a small object-oriented language with a hand-written lexer, a recursive-descent parser, and a tree-walking evaluator. A companion web playground lets visitors run programs.</p>
+      <p><sub>Java · JavaScript</sub></p>
+      <p><a href="https://github.com/manishtiwari2/bloop-interpreter-java">Source</a> · <a href="https://bloop-web.onrender.com/">Playground</a> · <a href="./PROJECTS.md#bloop-interpreter">Project details</a></p>
+    </td>
+  </tr>
+</table>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,py,ts,js,swift,spring,nestjs,fastapi,nodejs,express,prisma&theme=dark" alt="Languages and backend" /><br />
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,postgres,mysql,mongodb,redis,supabase,firebase&theme=dark" alt="Frontend and data" /><br />
-  <img src="https://skillicons.dev/icons?i=docker,git,githubactions,linux,vercel,postman,xcode&theme=dark" alt="Tools" />
-</p>
+## More projects
 
-**AI / ML:** RAG · Hybrid Search (BM25 + Dense) · Rerankers · LLM Agents · LLM Evals · LangChain · scikit-learn · XGBoost
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Customer Churn Predictor</h3>
+      <a href="./assets/projects/churn.png"><img src="./assets/projects/churn.png" alt="Screenshot of the churn prediction form and its result panel" width="100%"></a>
+      <p><strong>Model serving</strong></p>
+      <p>Served a Random Forest model through FastAPI, with a reproducible training pipeline, Docker, tests, and a model card. The selected model reached 0.855 ROC-AUC on the held-out test set.</p>
+      <p><sub>Python · scikit-learn · FastAPI · Docker</sub></p>
+      <p><a href="https://github.com/manishtiwari2/customer-churn-predictor">Source</a> · <a href="./PROJECTS.md#customer-churn-predictor">Project details</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>URL Shortener</h3>
+      <a href="./assets/projects/url-shortener.png"><img src="./assets/projects/url-shortener.png" alt="Architecture diagram of the short-link redirect path and asynchronous analytics" width="100%"></a>
+      <p><strong>Backend systems · Private source</strong></p>
+      <p>Built a modular Spring Boot service for short links. Redirects use Redis with a PostgreSQL fallback, while click analytics run off the request path.</p>
+      <p><sub>Java · Spring Boot · React · PostgreSQL · Redis</sub></p>
+      <p><a href="./PROJECTS.md#url-shortener">Architecture notes</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Contest Judge</h3>
+      <a href="./assets/projects/contest-judge.png"><img src="./assets/projects/contest-judge.png" alt="Screenshot of the Contest Judge host dashboard" width="100%"></a>
+      <p><strong>Developer tools</strong></p>
+      <p>Built a lightweight Java and Python contest judge with an in-browser editor, hidden-test grading, and a live host dashboard. Participants can join a contest over a local network.</p>
+      <p><sub>Python · Java</sub></p>
+      <p><a href="https://github.com/manishtiwari2/contest-self">Source</a> · <a href="./PROJECTS.md#contest-judge">Project details</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>TaskFlow API</h3>
+      <a href="./assets/projects/taskflow.png"><img src="./assets/projects/taskflow.png" alt="Screenshot of TaskFlow API’s Swagger documentation showing auth and project routes" width="100%"></a>
+      <p><strong>Backend API</strong></p>
+      <p>Built a REST API for project membership and task assignments with owner and member permissions, JWT authentication, OpenAPI documentation, and automated checks in CI.</p>
+      <p><sub>Django REST Framework · PostgreSQL · OpenAPI</sub></p>
+      <p><a href="https://github.com/manishtiwari2/taskflow-api">Source</a> · <a href="./PROJECTS.md#taskflow-api">Project details</a></p>
+    </td>
+  </tr>
+</table>
 
-## 📊 GitHub
+[More software projects, coursework, and practice repositories →](./PROJECTS.md#other-public-projects)
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=manishtiwari2&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manishtiwari2&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=manishtiwari2&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
-## 🧠 Problem Solving
-
-550+ problems solved on LeetCode, with solutions and approaches on GitHub.
-
-<p align="center">
-  <a href="https://leetcode.com/u/manish-tiwari/"><img src="https://leetcard.jacoblin.cool/manish-tiwari?theme=dark&font=Inter&ext=heatmap" alt="LeetCode stats" /></a>
-</p>
-
-## 🐍 Contribution snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/manishtiwari2/manishtiwari2/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/manishtiwari2/manishtiwari2/output/github-snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/manishtiwari2/manishtiwari2/output/github-snake.svg" />
-  </picture>
-</p>
-
-## ✍️ Latest posts
+## Writing
 
 <!-- BLOG-POST-LIST:START -->
 - [AI Agents: 25 Essential Terms Every Beginner Should Know](https://medium.com/@manishtiwari2578/ai-agents-25-essential-terms-every-beginner-should-know-918b211f8d50?source=rss-7de4616ce233------2)
@@ -77,10 +126,4 @@ Rebuilt 80% of the Beans Route iOS app using SwiftUI, MVVM and Clean Architectur
 - [From RNNs to ChatGPT: Understanding the Architecture Behind Modern AI](https://medium.com/@manishtiwari2578/from-rnns-to-chatgpt-understanding-the-architecture-behind-modern-ai-d701d8296e90?source=rss-7de4616ce233------2)
 <!-- BLOG-POST-LIST:END -->
 
-[More on Medium →](https://medium.com/@manishtiwari2578)
-
-## 🔭 Currently
-
-- Building backend and system-design depth (payments, queues, caching)
-- Practising DSA and interview problems
-- Preparing for software engineering internships
+[More on Medium](https://medium.com/@manishtiwari2578)
