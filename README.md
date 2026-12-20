@@ -4,7 +4,7 @@
 
 I build backend systems and full-stack products, with a focus on payment workflows, offline-first operations, and evaluating retrieval systems. I'm studying computer science at Sitare University and graduate in 2027.
 
-[Portfolio](https://manish-tiwari-2.vercel.app/) · [Résumé](https://manish-tiwari-2.vercel.app/Manish-Tiwari-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/manish-kumar-tiwari-2578) · [Email](mailto:manishtiwari2578@gmail.com)
+[Portfolio](https://manish-tiwari-2.vercel.app/) · [Resume](https://manish-tiwari-2.vercel.app/Manish-Tiwari-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/manish-tiwari2578/) · [Email](mailto:manishtiwari2578@gmail.com)
 
 ## Experience
 
