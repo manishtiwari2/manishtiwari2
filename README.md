@@ -12,6 +12,13 @@ I build backend systems and full-stack products, with a focus on payment workflo
 
 Rebuilt about 80% of the Beans Route iOS app with SwiftUI, MVVM, and Clean Architecture. Reduced third-party dependencies and automated code generation.
 
+## Open source
+
+Three pull requests merged into [system-design-mastery](https://github.com/mannietech15/system-design-mastery), a Python project for learning system design by running it (my first open-source contributions, merged 19 Dec 2026):
+
+- [#251](https://github.com/mannietech15/system-design-mastery/pull/251): the idempotency store no longer scans every stored key on each request. Finished keys sit in a min-heap ordered by start time, so cleanup only touches keys that expired. Closes [#209](https://github.com/mannietech15/system-design-mastery/issues/209).
+- [#253](https://github.com/mannietech15/system-design-mastery/pull/253) and [#254](https://github.com/mannietech15/system-design-mastery/pull/254): an optional `--seed N` for the demos of chapters 10, 13, 15, 18, 19, 20, 21, 23 and 24, with unchanged default output.
+
 ## Featured projects
 
 [Full project index](./PROJECTS.md) · [Public repositories](https://github.com/manishtiwari2?tab=repositories)
