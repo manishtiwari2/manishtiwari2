@@ -8,9 +8,9 @@ I build backend systems and full-stack products, with a focus on payment workflo
 
 ## Experience
 
-**iOS Engineer Intern, Beans.ai · May–July 2026**
+**SWE Intern, Beans.ai · May–July 2026**
 
-Rebuilt about 80% of the Beans Route iOS app with SwiftUI, MVVM, and Clean Architecture. Reduced third-party dependencies and automated code generation.
+Rebuilt the Beans Route iOS app with SwiftUI, MVVM, and Clean Architecture. Reduced third-party dependencies and automated code generation.
 
 ## Open source
 
