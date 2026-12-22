@@ -14,6 +14,11 @@ Rebuilt the Beans Route iOS app with SwiftUI, MVVM, and Clean Architecture. Redu
 
 ## Open source
 
+Three pull requests merged into [EO](https://github.com/objectionary/eo), an object-oriented programming language built in Java (merged 22 Dec 2026):
+
+- [#10371](https://github.com/objectionary/eo/pull/10371): `eo:infer` now keeps its outputs in the global cache, so an unchanged program is not inferred again. Closes [#10331](https://github.com/objectionary/eo/issues/10331).
+- [#10374](https://github.com/objectionary/eo/pull/10374) and [#10375](https://github.com/objectionary/eo/pull/10375): clearer naming in the runtime, inference and lowering modules, so "parent" and "dispatch target" each mean one thing. Part of [#10317](https://github.com/objectionary/eo/issues/10317).
+
 Three pull requests merged into [system-design-mastery](https://github.com/mannietech15/system-design-mastery), a Python project for learning system design by running it (my first open-source contributions, merged 19 Dec 2026):
 
 - [#251](https://github.com/mannietech15/system-design-mastery/pull/251): the idempotency store no longer scans every stored key on each request. Finished keys sit in a min-heap ordered by start time, so cleanup only touches keys that expired. Closes [#209](https://github.com/mannietech15/system-design-mastery/issues/209).
