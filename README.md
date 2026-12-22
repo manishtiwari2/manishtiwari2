@@ -14,10 +14,10 @@ Rebuilt the Beans Route iOS app with SwiftUI, MVVM, and Clean Architecture. Redu
 
 ## Open source
 
-Three pull requests merged into [objectionary/eo](https://github.com/objectionary/eo), the compiler and runtime for EOLANG, an experimental object-oriented language (merged 22 Dec 2026):
+Six pull requests merged into [objectionary/eo](https://github.com/objectionary/eo), the compiler and runtime for EOLANG, an experimental object-oriented language (merged 22 Dec 2026):
 
 - [#10371](https://github.com/objectionary/eo/pull/10371): the compiler now caches the results of its `eo:infer` step, so an unchanged program is not inferred again. Closes [#10331](https://github.com/objectionary/eo/issues/10331).
-- [#10374](https://github.com/objectionary/eo/pull/10374) and [#10375](https://github.com/objectionary/eo/pull/10375): `receiver` meant two things, so the runtime, inference and lowering modules now say "parent" or "dispatch target". Part of [#10317](https://github.com/objectionary/eo/issues/10317).
+- [#10372](https://github.com/objectionary/eo/pull/10372), [#10373](https://github.com/objectionary/eo/pull/10373), [#10374](https://github.com/objectionary/eo/pull/10374), [#10375](https://github.com/objectionary/eo/pull/10375) and [#10376](https://github.com/objectionary/eo/pull/10376): `receiver` meant two things, so the parser, printer, runtime, inference, lowering and Maven plugin modules now say "parent" or "dispatch target". Closes [#10317](https://github.com/objectionary/eo/issues/10317).
 
 Three pull requests merged into [system-design-mastery](https://github.com/mannietech15/system-design-mastery), a Python project for learning system design by running it (my first open-source contributions, merged 19 Dec 2026):
 
