@@ -6,7 +6,7 @@
 
 ### Alarsio
 
-Offline-first construction operations for contractors running multiple sites. I owned Sites and Attendance on a four-person team. The Expo app captures field attendance and site visits. A Next.js dashboard lets owners review and correct records. Supabase Postgres and row-level security enforce access, while the team’s SQLite outbox supports offline capture.
+Offline-first construction operations for contractors running multiple sites. The repo README lists Identity and Access, Sites, Workforce, Attendance, and Wage Summaries under my name on a four-person team. Some of these were handed to me when a teammate left. The Expo app captures field attendance and site visits. A Next.js dashboard lets owners review and correct records. Supabase Postgres and row-level security enforce access, while the team’s SQLite outbox supports offline capture.
 
 [Source and architecture](https://github.com/alarsio-labs/alarsio-web) · [Live site](https://www.alarsio.com/) · [Site screenshot](./assets/projects/alarsio.png)
 
@@ -18,7 +18,7 @@ Private source · [Architecture diagram](./assets/projects/upi-gateway.png)
 
 ### NextHire
 
-A coding practice platform with a browser editor, timed contests, and spaced repetition. A background judge runs Python, C++, and Java submissions against hidden tests in isolated Docker containers. Socket.IO pushes verdicts to the React client, with polling as a fallback.
+A coding practice platform with a browser editor, timed contests, and spaced repetition. A background judge runs Python, C++, and Java submissions against hidden tests in isolated Docker containers. Socket.IO pushes verdicts to the React client, with polling as a fallback. The repo documents 219 server tests and an end-to-end smoke script. It runs locally only; there is no hosted demo because the judge needs a Docker host.
 
 [Source](https://github.com/manishtiwari2/nexthire) · [Design notes](https://github.com/manishtiwari2/nexthire/tree/main/docs) · [Editor screenshot](./assets/projects/nexthire.png)
 
