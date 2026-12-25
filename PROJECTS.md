@@ -100,7 +100,7 @@ A Django REST API for creating projects, inviting members, and assigning tasks. 
 | [NeetCode Submissions](https://github.com/manishtiwari2/neetcode-submissions-vim2e07q) | Synced NeetCode submissions. |
 | [GATE CSE 2027 Resource Hub](https://github.com/manishtiwari2/GATE-CSE-2027-Resource-Hub) | Curated GATE CSE notes and previous-year papers. |
 | [Generative AI Learning](https://github.com/manishtiwari2/generative-ai-learning) | Notes and experiments on LLMs, RAG, and agents. |
-| [System Design Lab](https://github.com/manishtiwari2/system-design-lab) | 28 system design concepts as runnable Python lessons. |
+| [System Design Lab](https://github.com/manishtiwari2/system-design-lab) | 29 system design concepts as runnable Python lessons. |
 | [AgentSkill Studio](https://github.com/manishtiwari2/AgentSkillStudio) | Build and benchmark skills for AI coding agents. |
 | [DevDoctor MCP](https://github.com/manishtiwari2/devdoctor-mcp) | MCP server that diagnoses Java and Maven projects. |
 | [Swift OOP Labs](https://github.com/manishtiwari2/swift-oop-labs) | Object-oriented programming exercises in Swift. |

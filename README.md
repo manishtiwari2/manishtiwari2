@@ -66,6 +66,19 @@ Offline-first construction platform built by a four-person team, now in pilot. S
 
 [Source](https://github.com/alarsio-labs/alarsio-web) · [Live site](https://www.alarsio.com/) · [Feature status](https://github.com/alarsio-labs/alarsio-web/blob/main/docs/FEATURES.md) · [Details](./PROJECTS.md#alarsio)
 
+### System Design Lab
+
+<a href="https://github.com/manishtiwari2/system-design-lab"><img src="https://raw.githubusercontent.com/manishtiwari2/system-design-lab/main/assets/banner.svg" alt="System Design Lab" width="100%"></a>
+
+Open-source system design lessons you can run in plain Python: 29 chapters, 7 designs, and mock interviews. I maintain it and review contributions. Builds on the MIT-licensed [System Design Mastery](https://github.com/mannietech15/system-design-mastery).
+
+<p>
+<img src="https://img.shields.io/badge/Python-090a0e?style=flat-square&logo=python&logoColor=74a1ff" alt="Python">
+<img src="https://img.shields.io/badge/MIT_license-090a0e?style=flat-square" alt="MIT license">
+</p>
+
+[Source](https://github.com/manishtiwari2/system-design-lab) · [Latest release](https://github.com/manishtiwari2/system-design-lab/releases/latest) · [Contribute](https://github.com/manishtiwari2/system-design-lab/blob/main/CONTRIBUTING.md)
+
 ### NextHire
 
 <a href="./assets/projects/nexthire.png"><img src="./assets/projects/nexthire.png" alt="Screenshot of NextHire’s problem editor during a timed contest" width="100%"></a>
@@ -103,39 +116,35 @@ Cited question answering over PDFs: OCR, BM25 plus dense retrieval, reranking, a
 <table>
 <tr>
 <td width="50%" valign="top">
-<b><a href="https://github.com/manishtiwari2/system-design-lab">System Design Lab</a></b><br>
-28 system design concepts as Python lessons you can run.
-</td>
-<td width="50%" valign="top">
 <b><a href="https://github.com/manishtiwari2/AgentSkillStudio">AgentSkill Studio</a></b><br>
 Build and benchmark skills for AI coding agents (FastAPI, React).
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <b><a href="https://github.com/manishtiwari2/taskflow-api">TaskFlow API</a></b><br>
 Django REST API with JWT, tested access rules, and CI.
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <b><a href="https://github.com/manishtiwari2/devdoctor-mcp">DevDoctor MCP</a></b><br>
 Local MCP server that diagnoses Java and Maven projects.
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <b><a href="./PROJECTS.md#upi-gateway">UPI Gateway</a></b><br>
 Multi-merchant payments with signed, retried webhooks. Private source.
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <b><a href="https://github.com/manishtiwari2/gate-saathi">GATE Saathi</a></b><br>
 Exam practice with timed mocks and live study rooms.
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <b><a href="https://github.com/manishtiwari2/bloop-interpreter-java">BLOOP Interpreter</a></b><br>
 Hand-written lexer, parser, and evaluator, with a <a href="https://bloop-web.onrender.com/">web playground</a>.
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <b><a href="https://github.com/manishtiwari2/customer-churn-predictor">Customer Churn Predictor</a></b><br>
 Random Forest served through FastAPI, 0.855 ROC-AUC on the test set.
