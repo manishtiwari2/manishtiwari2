@@ -47,7 +47,7 @@ Rebuilt the Beans Route iOS app with SwiftUI, MVVM, and Clean Architecture. Redu
 
 - **[objectionary/eo](https://github.com/objectionary/eo/pulls?q=is%3Apr+author%3Amanishtiwari2+is%3Amerged)** (compiler): cached inference results and made naming consistent across six modules.
 - **[system-design-mastery](https://github.com/mannietech15/system-design-mastery/pulls?q=is%3Apr+author%3Amanishtiwari2+is%3Amerged)**: replaced a full key scan on every request with a min-heap.
-- **[ResumeBuilder](https://github.com/vaibhav-z-coder/ResumeBuilder_Ver1.0/pull/13)**: fixed database migrations so a fresh setup works.
+- **[ResumeBuilder](https://github.com/vaibhav-z-coder/ResumeBuilder_Ver1.0/pulls?q=is%3Apr+author%3Amanishtiwari2+is%3Amerged)**: fixed database migrations so a fresh setup works, and stopped resume sections from losing data when edited or previewed.
 
 ## <img src="./assets/icons/projects.svg" width="24" height="24" alt=""> Featured projects
 
