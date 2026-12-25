@@ -14,6 +14,10 @@ Rebuilt the Beans Route iOS app with SwiftUI, MVVM, and Clean Architecture. Redu
 
 ## Open source
 
+One pull request merged into [ResumeBuilder_Ver1.0](https://github.com/vaibhav-z-coder/ResumeBuilder_Ver1.0), an AI resume builder made with Next.js and PostgreSQL (merged 25 Dec 2026):
+
+- [#13](https://github.com/vaibhav-z-coder/ResumeBuilder_Ver1.0/pull/13): the Prisma migrations now match the schema, so `prisma migrate deploy` on an empty database creates every table and column the app needs. Closes [#5](https://github.com/vaibhav-z-coder/ResumeBuilder_Ver1.0/issues/5).
+
 Six pull requests merged into [objectionary/eo](https://github.com/objectionary/eo), the compiler and runtime for EOLANG, an experimental object-oriented language (merged 22 Dec 2026):
 
 - [#10371](https://github.com/objectionary/eo/pull/10371): the compiler now caches the results of its `eo:infer` step, so an unchanged program is not inferred again. Closes [#10331](https://github.com/objectionary/eo/issues/10331).
