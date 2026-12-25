@@ -7,6 +7,7 @@
 <a href="https://manish-tiwari-2.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-090a0e?style=for-the-badge&logo=vercel&logoColor=74a1ff" alt="Portfolio"></a>
 <a href="https://manish-tiwari-2.vercel.app/Manish-Tiwari-Resume.pdf"><img src="https://img.shields.io/badge/Resume-090a0e?style=for-the-badge&logo=readdotcv&logoColor=74a1ff" alt="Resume"></a>
 <a href="https://www.linkedin.com/in/manish-tiwari2578/"><img src="https://img.shields.io/badge/LinkedIn-090a0e?style=for-the-badge" alt="LinkedIn"></a>
+<a href="https://leetcode.com/u/manish-tiwari/"><img src="https://img.shields.io/badge/LeetCode-090a0e?style=for-the-badge&logo=leetcode&logoColor=74a1ff" alt="LeetCode"></a>
 <a href="mailto:manishtiwari2578@gmail.com"><img src="https://img.shields.io/badge/Email-090a0e?style=for-the-badge&logo=gmail&logoColor=74a1ff" alt="Email"></a>
 <a href="https://medium.com/@manishtiwari2578"><img src="https://img.shields.io/badge/Medium-090a0e?style=for-the-badge&logo=medium&logoColor=74a1ff" alt="Medium"></a>
 
