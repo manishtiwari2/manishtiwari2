@@ -52,14 +52,16 @@ Rebuilt the Beans Route iOS app with SwiftUI, MVVM, and Clean Architecture. Redu
 
 ### Alarsio
 
-<a href="./assets/projects/alarsio.png"><img src="./assets/projects/alarsio.png" alt="Screenshot of the Alarsio public site" width="100%"></a>
+<a href="./assets/projects/alarsio.png"><img src="./assets/projects/alarsio.png" alt="Alarsio home page with sample sites and figures" width="100%"></a>
 
 Offline-first construction platform built by a four-person team, now in pilot. Supervisors capture attendance in the field, and owners review it on the web. I own identity and access, sites, workforce, attendance, and wage summaries. Access is enforced with row-level security, with SQL tests and CI.
 
+<p>
 <img src="https://img.shields.io/badge/Next.js-090a0e?style=flat-square&logo=nextdotjs&logoColor=74a1ff" alt="Next.js">
 <img src="https://img.shields.io/badge/Expo-090a0e?style=flat-square&logo=expo&logoColor=74a1ff" alt="Expo">
 <img src="https://img.shields.io/badge/Supabase-090a0e?style=flat-square&logo=supabase&logoColor=74a1ff" alt="Supabase">
 <img src="https://img.shields.io/badge/Turborepo-090a0e?style=flat-square&logo=turborepo&logoColor=74a1ff" alt="Turborepo">
+</p>
 
 [Source](https://github.com/alarsio-labs/alarsio-web) · [Live site](https://www.alarsio.com/) · [Feature status](https://github.com/alarsio-labs/alarsio-web/blob/main/docs/FEATURES.md) · [Details](./PROJECTS.md#alarsio)
 
@@ -69,11 +71,13 @@ Offline-first construction platform built by a four-person team, now in pilot. S
 
 Online judge that runs code in a throwaway Docker container: no network, read-only filesystem, non-root user, memory and time limits. A BullMQ worker runs submissions, never the API. 219 server tests. Runs locally; there is no hosted demo.
 
+<p>
 <img src="https://img.shields.io/badge/React-090a0e?style=flat-square&logo=react&logoColor=74a1ff" alt="React">
 <img src="https://img.shields.io/badge/Node.js-090a0e?style=flat-square&logo=nodedotjs&logoColor=74a1ff" alt="Node.js">
 <img src="https://img.shields.io/badge/PostgreSQL-090a0e?style=flat-square&logo=postgresql&logoColor=74a1ff" alt="PostgreSQL">
 <img src="https://img.shields.io/badge/Redis-090a0e?style=flat-square&logo=redis&logoColor=74a1ff" alt="Redis">
 <img src="https://img.shields.io/badge/Docker-090a0e?style=flat-square&logo=docker&logoColor=74a1ff" alt="Docker">
+</p>
 
 [Source](https://github.com/manishtiwari2/nexthire) · [Design notes](https://github.com/manishtiwari2/nexthire/tree/main/docs) · [Testing](https://github.com/manishtiwari2/nexthire/blob/main/docs/TESTING.md) · [Details](./PROJECTS.md#nexthire)
 
@@ -83,11 +87,13 @@ Online judge that runs code in a throwaway Docker container: no network, read-on
 
 Cited question answering over PDFs: OCR, BM25 plus dense retrieval, reranking, and a bounded agent loop, tested with a 76-question benchmark. The agent loop scored lower on faithfulness than the plain hybrid baseline (0.91 vs 0.95, on lightweight stand-in models). Runs locally with Docker Compose.
 
+<p>
 <img src="https://img.shields.io/badge/Python-090a0e?style=flat-square&logo=python&logoColor=74a1ff" alt="Python">
 <img src="https://img.shields.io/badge/BM25-090a0e?style=flat-square" alt="BM25">
 <img src="https://img.shields.io/badge/Cross--encoder_reranking-090a0e?style=flat-square" alt="Cross-encoder reranking">
 <img src="https://img.shields.io/badge/PostgreSQL-090a0e?style=flat-square&logo=postgresql&logoColor=74a1ff" alt="PostgreSQL">
 <img src="https://img.shields.io/badge/Docker-090a0e?style=flat-square&logo=docker&logoColor=74a1ff" alt="Docker">
+</p>
 
 [Source](https://github.com/manishtiwari2/agentic-rag-pdf) · [Results](https://github.com/manishtiwari2/agentic-rag-pdf#results) · [Limitations](https://github.com/manishtiwari2/agentic-rag-pdf#honest-limitations) · [Details](./PROJECTS.md#agentic-rag-over-pdfs)
 
