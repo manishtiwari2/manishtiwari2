@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Manish Tiwari, backend and full-stack engineer">
+  <defs>
+    <radialGradient id="a" cx="0.3" cy="0" r="0.8">
+      <stop offset="0" stop-color="#74a1ff" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#74a1ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="b" cx="1" cy="0.8" r="0.6">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="320" rx="16" fill="#090a0e"/>
+  <rect width="1200" height="320" rx="16" fill="url(#a)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#b)"/>
+  <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="162" font-size="104" font-weight="700" fill="#f0f2f4">Manish Tiwari</text>
+    <text x="600" y="242" font-size="52" font-weight="500" fill="#74a1ff">Backend and full-stack engineer</text>
+  </g>
+</svg>
