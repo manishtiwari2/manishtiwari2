@@ -38,20 +38,23 @@ Online judge that runs code in a throwaway Docker container: no network, read-on
 
 [Source](https://github.com/manishtiwari2/nexthire) · [Design notes](https://github.com/manishtiwari2/nexthire/tree/main/docs) · [Testing](https://github.com/manishtiwari2/nexthire/blob/main/docs/TESTING.md) · [Details](./PROJECTS.md#nexthire)
 
-### TaskFlow API
+### Agentic RAG over PDFs
 
-<a href="./assets/projects/taskflow.png"><img src="./assets/projects/taskflow.png" alt="Screenshot of TaskFlow API’s Swagger documentation showing auth and project routes" width="100%"></a>
+<a href="./assets/projects/agentic-rag.png"><img src="./assets/projects/agentic-rag.png" alt="Architecture diagram of PDF ingestion, hybrid retrieval, reranking, and answer generation" width="100%"></a>
 
-Django REST API for projects, members, and tasks, with JWT authentication and tested access rules. A test caps the project list at 3 queries. 46 tests, 99% coverage, and CI on PostgreSQL 16.
+Cited question answering over PDFs: OCR, BM25 plus dense retrieval, reranking, and a bounded agent loop, tested with a 76-question benchmark. The agent loop scored lower on faithfulness than the plain hybrid baseline (0.91 vs 0.95, on lightweight stand-in models). Runs locally with Docker Compose.
 
-<sub>Django REST Framework · PostgreSQL · OpenAPI</sub>
+<sub>Python · BM25 · Cross-encoder reranking · PostgreSQL · Docker</sub>
 
-[Source and setup](https://github.com/manishtiwari2/taskflow-api) · [Interview notes](https://github.com/manishtiwari2/taskflow-api/blob/main/docs/INTERVIEW_NOTES.md) · [Details](./PROJECTS.md#taskflow-api)
+[Source](https://github.com/manishtiwari2/agentic-rag-pdf) · [Results](https://github.com/manishtiwari2/agentic-rag-pdf#results) · [Limitations](https://github.com/manishtiwari2/agentic-rag-pdf#honest-limitations) · [Details](./PROJECTS.md#agentic-rag-over-pdfs)
 
 ## More projects
 
+- **[System Design Lab](https://github.com/manishtiwari2/system-design-lab)**: 28 system design concepts as Python lessons you can run.
+- **[AgentSkill Studio](https://github.com/manishtiwari2/AgentSkillStudio)**: build and benchmark skills for AI coding agents (FastAPI, React).
+- **[TaskFlow API](https://github.com/manishtiwari2/taskflow-api)**: Django REST API with JWT, tested access rules, and CI.
+- **[DevDoctor MCP](https://github.com/manishtiwari2/devdoctor-mcp)**: local MCP server that diagnoses Java and Maven projects.
 - **[UPI Gateway](./PROJECTS.md#upi-gateway)** (private source): multi-merchant payments with signed, retried webhooks.
-- **[Agentic RAG over PDFs](./PROJECTS.md#agentic-rag-over-pdfs)** (private source): cited PDF answers, evaluated on 76 human-verified questions.
 - **[GATE Saathi](https://github.com/manishtiwari2/gate-saathi)**: exam practice with timed mocks and live study rooms.
 - **[BLOOP Interpreter](https://github.com/manishtiwari2/bloop-interpreter-java)**: hand-written lexer, parser, and evaluator, with a [web playground](https://bloop-web.onrender.com/).
 - **[Customer Churn Predictor](https://github.com/manishtiwari2/customer-churn-predictor)**: Random Forest served through FastAPI, 0.855 ROC-AUC on the test set.

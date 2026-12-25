@@ -24,9 +24,9 @@ A coding practice platform with a browser editor, timed contests, and spaced rep
 
 ### Agentic RAG over PDFs
 
-A Python pipeline for cited PDF question answering. It uses OCR for scanned pages, combines FAISS and BM25 retrieval, and reranks the fused candidates. Page references resolve from retrieved passages. I compared a baseline with a bounded agent loop using 76 human-verified questions across five PDFs and kept the baseline after the agent loop reduced faithfulness.
+A Python pipeline for cited PDF question answering. It uses OCR for scanned pages, combines FAISS and BM25 retrieval, and reranks the fused candidates. Page references resolve from retrieved passages. I compared a baseline with a bounded agent loop using 76 human-verified questions across five PDFs and kept the baseline after the agent loop reduced faithfulness. These runs use lightweight stand-in models.
 
-Private source · [Pipeline diagram](./assets/projects/agentic-rag.png)
+[Source](https://github.com/manishtiwari2/agentic-rag-pdf) · [Pipeline diagram](./assets/projects/agentic-rag.png)
 
 ### GATE Saathi
 
@@ -100,6 +100,9 @@ A Django REST API for creating projects, inviting members, and assigning tasks. 
 | [NeetCode Submissions](https://github.com/manishtiwari2/neetcode-submissions-vim2e07q) | Synced NeetCode submissions. |
 | [GATE CSE 2027 Resource Hub](https://github.com/manishtiwari2/GATE-CSE-2027-Resource-Hub) | Curated GATE CSE notes and previous-year papers. |
 | [Generative AI Learning](https://github.com/manishtiwari2/generative-ai-learning) | Notes and experiments on LLMs, RAG, and agents. |
+| [System Design Lab](https://github.com/manishtiwari2/system-design-lab) | 28 system design concepts as runnable Python lessons. |
+| [AgentSkill Studio](https://github.com/manishtiwari2/AgentSkillStudio) | Build and benchmark skills for AI coding agents. |
+| [DevDoctor MCP](https://github.com/manishtiwari2/devdoctor-mcp) | MCP server that diagnoses Java and Maven projects. |
 | [Swift OOP Labs](https://github.com/manishtiwari2/swift-oop-labs) | Object-oriented programming exercises in Swift. |
 | [Advanced OOP Java Labs](https://github.com/manishtiwari2/advance-oop-java-labs) | Advanced object-oriented programming exercises in Java. |
 | [Startup](https://github.com/manishtiwari2/startup) | Project research and planning materials, including a tracker and roadmap. |
