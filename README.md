@@ -25,7 +25,7 @@ const manish = {
   education: "CS at Sitare University",
   graduating: 2027,
   experience: "SWE intern, Beans.ai",
-  openSource: "15 merged pull requests",
+  openSource: "29 merged pull requests",
   languages: [
     "TypeScript", "JavaScript",
     "Python", "Java", "Swift",
@@ -47,9 +47,12 @@ Rebuilt the Beans Route iOS app with SwiftUI, MVVM, and Clean Architecture. Redu
 
 - **[objectionary/eo](https://github.com/objectionary/eo/pulls?q=is%3Apr+author%3Amanishtiwari2+is%3Amerged)** (compiler): cached inference results and made naming consistent across six modules.
 - **[system-design-mastery](https://github.com/mannietech15/system-design-mastery/pulls?q=is%3Apr+author%3Amanishtiwari2+is%3Amerged)**: replaced a full key scan on every request with a min-heap.
-- **[ResumeBuilder](https://github.com/vaibhav-z-coder/ResumeBuilder_Ver1.0/pulls?q=is%3Apr+author%3Amanishtiwari2+is%3Amerged)**: fixed database migrations so a fresh setup works, stopped resume sections from losing data when edited or previewed, and made password resets end old sessions and limit one-time code attempts.
-- **[wirecheck](https://github.com/NAMAN-VERMA-02/wirecheck/pulls?q=is%3Apr+author%3Amanishtiwari2+is%3Amerged)**: made the checker catch Python names that are only defined in a scope the line cannot see.
+- **[ResumeBuilder](https://github.com/vaibhav-z-coder/ResumeBuilder_Ver1.0/pulls?q=is%3Apr+author%3Amanishtiwari2+is%3Amerged)**: fixed database migrations so a fresh setup works, stopped resume sections from losing data when edited or previewed, and made password resets end old sessions and limit one-time code attempts. Also added draft auto-save and a field for a personal Gemini API key.
+- **[wirecheck](https://github.com/NAMAN-VERMA-02/wirecheck/pulls?q=is%3Apr+author%3Amanishtiwari2+is%3Amerged)**: made the checker catch Python names that are only defined in a scope the line cannot see, warn when parameters change places, and report setting a property that has no setter.
 - **[gitcompare](https://github.com/Kuldeeep18/gitcompare/pulls?q=is%3Apr+author%3Amanishtiwari2+is%3Amerged)**: fixed repository contributor counts that stopped at 30.
+- **[EventBuddy](https://github.com/TGW-Innovators/EventBuddy-TGW/pulls?q=is%3Apr+author%3Amanishtiwari2+is%3Amerged)**: fixed round and submission bugs, so closed rounds are no longer offered, drafts keep saving, and tracks in use are not deleted.
+- **[PyCode Intelligence Workbench](https://github.com/KartikeyG-world/pycode-intelligence-workbench/pulls?q=is%3Apr+author%3Amanishtiwari2+is%3Amerged)**: taught the Python analyzer to handle `yield` in conditions, dynamic attribute lookups, and property setter and deleter costs.
+- **[kshemOS](https://github.com/GoldRay19/kshemOS/pulls?q=is%3Apr+author%3Amanishtiwari2+is%3Amerged)**: stopped audit events rejected by the server from being saved in the browser.
 
 ## <img src="./assets/icons/projects.svg" width="24" height="24" alt=""> Featured projects
 
