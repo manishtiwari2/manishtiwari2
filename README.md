@@ -50,6 +50,9 @@ Rebuilt the Beans Route iOS app with SwiftUI, MVVM, and Clean Architecture. Redu
 - **[ResumeBuilder](https://github.com/vaibhav-z-coder/ResumeBuilder_Ver1.0/pulls?q=is%3Apr+author%3Amanishtiwari2+is%3Amerged)**: fixed database migrations so a fresh setup works, stopped resume sections from losing data when edited or previewed, and made password resets end old sessions and limit one-time code attempts.
 - **[wirecheck](https://github.com/NAMAN-VERMA-02/wirecheck/pulls?q=is%3Apr+author%3Amanishtiwari2+is%3Amerged)**: made the checker catch Python names that are only defined in a scope the line cannot see.
 - **[gitcompare](https://github.com/Kuldeeep18/gitcompare/pulls?q=is%3Apr+author%3Amanishtiwari2+is%3Amerged)**: fixed repository contributor counts that stopped at 30.
+- **[EventBuddy](https://github.com/TGW-Innovators/EventBuddy-TGW/pulls?q=is%3Apr+author%3Amanishtiwari2+is%3Amerged)**: fixed round and submission bugs, so closed rounds are no longer offered, drafts keep saving, and tracks in use are not deleted.
+- **[PyCode Intelligence Workbench](https://github.com/KartikeyG-world/pycode-intelligence-workbench/pulls?q=is%3Apr+author%3Amanishtiwari2+is%3Amerged)**: taught the Python analyzer to handle `yield` in conditions, dynamic attribute lookups, and property setter and deleter costs.
+- **[kshemOS](https://github.com/GoldRay19/kshemOS/pulls?q=is%3Apr+author%3Amanishtiwari2+is%3Amerged)**: stopped audit events rejected by the server from being saved in the browser.
 
 ## <img src="./assets/icons/projects.svg" width="24" height="24" alt=""> Featured projects
 
