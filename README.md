@@ -2,7 +2,7 @@
 
 <img src="./assets/banner.svg" width="100%" alt="Manish Tiwari, backend and full-stack engineer">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=74A1FF&background=090A0E&center=true&vCenter=true&width=480&height=44&lines=Backend+and+full-stack+engineer;React+%C2%B7+Node.js+%C2%B7+PostgreSQL;Open+to+internships+and+early-career+roles" alt="Backend and full-stack engineer. React, Node.js, PostgreSQL. Open to internships and early-career roles.">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=74A1FF&background=090A0E&center=true&vCenter=true&width=480&height=44&lines=Backend+and+full-stack+engineer;React+%C2%B7+Node.js+%C2%B7+PostgreSQL;Open+to+software+engineering+internships" alt="Backend and full-stack engineer. React, Node.js, PostgreSQL. Open to software engineering internships.">
 
 <a href="https://manish-tiwari-2.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-090a0e?style=for-the-badge&logo=vercel&logoColor=74a1ff" alt="Portfolio"></a>
 <a href="https://manish-tiwari-2.vercel.app/Manish-Tiwari-Resume.pdf"><img src="https://img.shields.io/badge/Resume-090a0e?style=for-the-badge&logo=readdotcv&logoColor=74a1ff" alt="Resume"></a>
@@ -22,8 +22,8 @@
 ```ts
 const manish = {
   role: "Backend and full-stack",
-  education: "CS at Sitare University",
-  graduating: 2027,
+  education: "CS at Sitare University with SRMU",
+  graduating: 2028,
   experience: "SWE intern, Beans.ai",
   openSource: "29 merged pull requests",
   languages: [
@@ -31,17 +31,16 @@ const manish = {
     "Python", "Java", "Swift",
   ],
   lookingFor: [
-    "internships",
-    "early-career roles",
+    "software engineering internships",
   ],
 };
 ```
 
 ## <img src="./assets/icons/experience.svg" width="24" height="24" alt=""> Experience
 
-**SWE Intern, Beans.ai · May–July 2026**
+**Software Engineer Intern, Beans.ai · May–July 2026**
 
-Rebuilt the Beans Route iOS app with SwiftUI, MVVM, and Clean Architecture. Reduced third-party dependencies and automated code generation.
+Rebuilt about 80% of the Beans Route iOS app with SwiftUI, MVVM, and Clean Architecture. Reduced third-party dependencies and automated code generation.
 
 ## <img src="./assets/icons/opensource.svg" width="24" height="24" alt=""> Open source
 
