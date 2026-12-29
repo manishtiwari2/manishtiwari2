@@ -25,7 +25,7 @@ const manish = {
   education: "CS at Sitare University",
   graduating: 2027,
   experience: "SWE intern, Beans.ai",
-  openSource: "15 merged pull requests",
+  openSource: "29 merged pull requests",
   languages: [
     "TypeScript", "JavaScript",
     "Python", "Java", "Swift",
