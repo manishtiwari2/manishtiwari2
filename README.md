@@ -24,7 +24,7 @@ const manish = {
   role: "Backend and full-stack",
   education: "CS at Sitare University with SRMU",
   graduating: 2028,
-  experience: "SWE intern, Beans.ai",
+  experience: ["Co-Founder, Alarsio", "SWE intern, Beans.ai"],
   openSource: "29 merged pull requests",
   languages: [
     "TypeScript", "JavaScript",
@@ -37,6 +37,10 @@ const manish = {
 ```
 
 ## <img src="./assets/icons/experience.svg" width="24" height="24" alt=""> Experience
+
+**Co-Founder, Alarsio · August 2026–present**
+
+Building an offline-first operations app for small construction contractors. My work so far: 750+ commits and 200+ merged pull requests.
 
 **Software Engineer Intern, Beans.ai · May–July 2026**
 
@@ -59,7 +63,7 @@ Rebuilt about 80% of the Beans Route iOS app with SwiftUI, MVVM, and Clean Archi
 
 <a href="./assets/projects/alarsio.png"><img src="./assets/projects/alarsio.png" alt="Alarsio home page with sample sites and figures" width="100%"></a>
 
-Offline-first construction platform built by a four-person team, now in pilot. Supervisors capture attendance in the field, and owners review it on the web. I own identity and access, sites, workforce, attendance, and wage summaries. Access is enforced with row-level security, with SQL tests and CI.
+Offline-first construction platform built by a four-person team, now in pilot. Supervisors capture attendance in the field, and owners review it on the web. I own identity and access, sites, workforce, attendance, and wage summaries. Access is enforced with row-level security, with 70+ SQL test files and CI.
 
 <p>
 <img src="https://img.shields.io/badge/Next.js-090a0e?style=flat-square&logo=nextdotjs&logoColor=74a1ff" alt="Next.js">

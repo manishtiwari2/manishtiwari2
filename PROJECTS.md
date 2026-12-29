@@ -6,7 +6,7 @@
 
 ### Alarsio
 
-Offline-first construction operations for contractors running multiple sites. On a four-person team, I own Identity and Access, Sites, Workforce, Attendance, and Wage Summaries. The Expo app captures field attendance and site visits. A Next.js dashboard lets owners review and correct records. Supabase Postgres and row-level security enforce access, while the team’s SQLite outbox supports offline capture.
+Offline-first construction operations for contractors running multiple sites. I co-founded it. On a four-person team, I own Identity and Access, Sites, Workforce, Attendance, and Wage Summaries. The Expo app captures field attendance and site visits. A Next.js dashboard lets owners review and correct records. Supabase Postgres and row-level security enforce access, while the team’s SQLite outbox supports offline capture.
 
 [Source and architecture](https://github.com/alarsio-labs/alarsio-web) · [Live site](https://www.alarsio.com/) · [Site screenshot](./assets/projects/alarsio.png)
 
